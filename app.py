@@ -6,12 +6,12 @@ st.title("CV Match Engine")
 st.caption("Upload your CV and discover how well it matches your dream job")
 
 uploaded_file = st.file_uploader(
-    "INSERISCI IL TUO CV",
+    "UPLOAD YOUR RESUME",
     type=["pdf"]
 )
 
 if uploaded_file:
-    st.write("✅ CV caricato!")
+    st.write("✅ RESUME UPLOADED!")
 
     pdf = PdfReader(uploaded_file)
 
